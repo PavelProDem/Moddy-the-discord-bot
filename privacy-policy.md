@@ -129,4 +129,4 @@ We will announce material changes in [ANNOUNCEMENT CHANNEL] before they take eff
 
 ## 11. Contact
 
-moddy.owner@protonmail.com · discord.gg/YXURdYJCh8
+moddy.owner@protonmail.com · [discord.gg/YXURdYJCh8](discord.gg/YXURdYJCh8)
