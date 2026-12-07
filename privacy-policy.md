@@ -125,8 +125,8 @@ This policy works within the Discord Terms of Service, the Developer Terms and t
 
 ## 10. Changes
 
-We will announce material changes in [ANNOUNCEMENT CHANNEL] before they take effect, and the date at the top will change. Continued use after that date means you accept the change.
+We will announce material changes in the support server (see section 11) and announce through the bot (if you have set up the /updates channel) before they take effect, and the date at the top will change. Continued use after that date means you accept the change.
 
 ## 11. Contact
 
-moddy.owner@protonmail.com · [discord.gg/YXURdYJCh8](https://discord.com/invite/YXURdYJCh8)
+moddy.owner@protonmail.com · [Moddy Support Server](https://discord.com/invite/YXURdYJCh8)
