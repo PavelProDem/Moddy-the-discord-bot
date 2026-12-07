@@ -86,7 +86,7 @@ We do not sell your data, share it with advertising networks or data brokers, or
 | Recently seen messages in the bot's Discord library | Held in memory for a short time | Lost on restart. |
 | Logs (console and recent errors) | Recent warnings and errors are kept in memory until restart. Console output is kept by the hosting provider for [PERIOD]. | Log lines may include user and server IDs. |
 
-When the bot is removed from a server, [DRAFTING NOTE: the code does not currently delete that server's data when the bot leaves. Choose one: (a) say "data for that server is kept until the periods above end, or until a request is made", or (b) add an automatic deletion and say "data for that server is deleted within [X] days".]
+When the bot is removed from a server, data for that server is deleted within 3 days. (Server staff have the ability to change this to delete information instantly as soon as the not is removed.) 
 
 When you leave a server, your duty and event records there are deleted, your permit assignments are removed, and your row is removed from connected sheets.
 
