@@ -5,8 +5,11 @@ permalink: /privacy-policy/
 # Privacy Policy
 
 **Bot:** Moddy
+
 **Operator:** @pavelprodem, Finland, Åland Islands
+
 **Contact:** moddy.owner@protonmail.com
+
 **Effective:** 07.12.2026 (DD.MM.YYYY)
 
 This policy explains what the bot stores when you use it on Discord, why, how long, who can see it, and what you can do about it. It applies to people who use the bot's commands, are moderated by it, appeal a punishment, or are on a server where the bot's features are switched on.
