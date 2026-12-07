@@ -97,7 +97,7 @@ You can ask for any of the following:
 - **See your data and get a copy.** Use `/privacy mydata` in a server, or `/privacy mydata everywhere` for all servers. You get a summary and a JSON file, visible only to you. [DRAFTING NOTE: the current export lists proof files as a yes/no flag and does not include their contents. Either add the contents, or say so here.]
 - **Delete your data.** Use `/privacy request deletion`. Duty, event and sheet data are deleted straight away after you confirm. Moderation and network records are kept for safety, so a person reviews that part. Staff may keep a record of a temporary ban that is still running.
 - **Delete your account.** Use `/acc delete` or `/gacc delete`. These ask for your password, so that someone who takes over your Discord session cannot delete your account.
-- **Correct, restrict, or object to use of your data**, or ask a question about it: email [PRIVACY EMAIL].
+- **Correct, restrict, or object to use of your data**, or ask a question about it: email moddy.owner@protonmail.com.
 - **Complain** to your data protection authority if you live in the EU, EEA or UK.
 
 We reply within one month. Nothing the bot does decides anything about you without a person being able to review it, except the automatic actions described in section 7.
@@ -129,4 +129,4 @@ We will announce material changes in [ANNOUNCEMENT CHANNEL] before they take eff
 
 ## 11. Contact
 
-[PRIVACY EMAIL] · [SUPPORT SERVER LINK]
+moddy.owner@protonmail.com · discord.gg/YXURdYJCh8
