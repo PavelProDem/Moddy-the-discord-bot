@@ -2,129 +2,140 @@
 title: Privacy Policy
 permalink: /privacy-policy/
 ---
-# Privacy Policy
 
 **Bot:** Moddy  
 **Operator:** @pavelprodem, Finland, Åland Islands  
 **Contact:** moddy.owner@protonmail.com  
-**Effective:** 10.12.2026 (DD.MM.YYYY)
+**Effective:** 12.12.2026
 
-This policy explains what the bot stores when you use it on Discord, why, how long, who can see it, and what you can do about it. `/privacy info` in Discord gives a short version of this page.
+This policy explains what Moddy stores when you use it on Discord, why, how long, who can see it, and what you can do about it. It applies to people who use the bot's commands, are moderated by it, appeal a punishment, or are on a server where its features are enabled. `/privacy info` gives a short version in Discord.
 
-The bot is run by its operator. Each server's staff decide how the bot is used in that server and are responsible for the moderation decisions made there.
+## Who is who
+
+- **The operator** (@pavelprodem) runs and configures the bot, including its software, Discord token and security keys. The operator has owner-only commands described in section 4 and is the contact for requests about data across all servers.
+- **Hosting provider** (Vortigern Industries) hosts Moddy and its data on infrastructure in the United States. The provider says its authorized host-device operator may access the bot’s files, memory or logs only to help the operator, address harm to the hosting device, enforce its service rules, or comply with law. Access is limited to that person and is not logged. The provider says it notifies the operator when such access occurs and within 24 hours after discovering suspected unauthorized access. The provider’s retention period for infrastructure logs is not specified to the operator. 
+- **Server staff** choose which bot features to enable and where logs are sent. They decide how to use the bot in their server and are responsible for moderation decisions there.
+- **Discord** operates the platform on which the bot runs and handles activity within Discord under its own policies.
 
 ## 1. Who may use the bot
 
-Discord requires users to be at least 13 years old. The bot is for people who meet that requirement and the minimum age of digital consent where they live. If we learn that we hold data about a younger person, we delete it.
+Discord requires users to be at least 13 years old. Users must also meet the minimum age of digital consent where they live. The bot does not verify users' ages. If you believe the bot holds data about someone who is below the required age, contact the operator.
 
 ## 2. What is stored
 
-The bot stores only what a feature needs. Nothing is stored unless a server turns that feature on or someone uses a command.
+The bot stores information needed for features that a server enables or a person uses.
 
-**Discord identifiers.** Your Discord user ID, and the IDs of the servers, channels, roles and messages that a feature refers to. Server names are stored with network alerts and in the global log. Usernames and display names are not stored in the bot's database; they may be sent to Google Sheets if a server connects one (section 4).
+**Discord identifiers and server information.** The bot stores user, server, channel, role and message IDs when a feature needs them. Network records and the global log can include server names. The bot generally uses IDs rather than storing Discord usernames or display names in its database. A display name may be sent to a connected Google Sheet as described in section 4.
 
-**Moderation records.** For each warning, timeout, kick, ban, unban and message purge: the target's user ID, the action, the reason written by the moderator, the duration, the date, the moderator's user ID, and any proof. Proof is a file (up to 8 MB), stored in the bot's database with the record, or a link. The person who is punished is sent the record, including who gave it.
+**Moderation records.** Warnings, timeouts, kicks, bans, unbans and message purges can be recorded with the affected user's ID, action, reason, duration, date, moderator's ID and any proof. Proof can be a link or a file of up to 8 MB, stored with the case. The bot attempts to send the punished person the case details, including who issued it, by direct message; Discord may prevent delivery. A server may also receive the case in its moderation-log channel.
 
-**Appeals.** The text you write, the case it concerns, the decision and the reviewer's note.
+**Appeals.** An appeal stores your message, the case it concerns, its status and dates, the decision and reviewer's note, and the reviewer's user ID. Open appeals remain until decided. Decided appeals are deleted after 30 days. An appeal can be reviewed by the server that issued the case, by a network's designated reviewers, or by global staff for universal-network cases, depending on the configuration.
 
-**Duty and event records.** Duty sessions include your user ID, start and end times, duration and any note entered. Event records include the event type and date, each listed participant's user ID and role (host, co-host, supervisor or attendee), the user ID of the person who logged the event, and a link to the proof post. These records can include members who are listed in an event, including people who only attended.
+**Duty and event records.** Duty records include your user ID, start and end times, duration and any note entered. Event records include the event type and date, listed participants' IDs and roles (host, co-host, supervisor or attendee), and the ID of the person who logged the event. The bot stores a link to the event's proof post. Events can include people who only attended. Proof files or links submitted for an event are posted to a Discord channel chosen by that server; the bot stores the link to the post, not a copy of the event attachment in its database.
 
-**Network records.** When a server's staff ban, kick, time out or unban someone through a network (or an appeal lifts a ban or timeout), the bot keeps the target's user ID, the action, the reason, the duration, any proof link, any proof file, the name and ID of the server where it happened, the moderator's user ID, and when it was sent. The moderator's ID is kept in the bot's database but is not sent to receiving servers. A proof file is kept while alerts are queued or being delivered and is removed when it is no longer needed for delivery.
+**Network records.** When shared through a network, a ban, kick, timeout, unban or timeout lift can create a network record. It includes the target's ID, action, reason, duration, proof link or file, the source server's name and ID, the moderator's ID, and the date. The moderator's ID is kept by the bot but is not sent to receiving servers. A proof file is kept while it is needed for queued or in-progress delivery, then removed. Alerts or reviews that are still pending can keep the underlying network record beyond 90 days.
 
-**Accounts (staff only).** For the bot's password-protected commands: your user ID, a salted password hash plus a second hash used to catch look-alike passwords, an encrypted two-factor secret if you enable it, hashed recovery codes, and the date and outcome of sign-in attempts. The bot also keeps temporary failed-attempt and lockout information to limit password guessing. Passwords are never stored in readable form.
+**Staff accounts.** Password-protected commands use staff accounts. The bot stores the account holder's ID, a salted password hash, a second password-derived hash used to detect similar passwords, account creation and password-change dates, an encrypted two-factor secret if enabled, and hashes of recovery codes. It also stores authentication events and temporary failed-attempt and lockout data, including failure counts, the failure window, lockout expiry and repeated-lockout count. Passwords and recovery codes are not stored in readable form.
 
-**Permits.** Which permit level you or your roles hold, and any exceptions set for you. Actions done with a global permit are written to a global log with the command, the time, the server and its options.
+**Permits and global activity.** The bot stores permit levels assigned to users or roles and user- or role-specific allow/deny exceptions. Actions allowed by a global permit, changes to global permits, and certain operator commands are written to the global log with details such as the user, command, time, server and options.
 
-**Privacy requests.** The request you made, any note, and the decision.
+**Privacy requests and deletion records.** Privacy requests store the request type, scope, any note, status and decision details. A separate deletion ledger records a timestamp, action type, user ID and server ID (and, where applicable, a short detail) so that deletions can be repeated after an old backup is restored. The ledger does not store the person's other records.
 
-**Deletion record.** When personal data is deleted for a person, the bot notes the time, the user ID, the server and the kind of deletion, and nothing else (section 5).
+**Support contacts.** Information you send to the operator by email or in the support server may be retained to respond to you and handle your request.
 
-**Support contacts.** Anything you send us by email or in support.
+## 3. Message handling and server logs
 
-## 3. What is not stored
+- The bot does not save ordinary message text to its database. It reads messages to run auto-moderation rules. If duplicate-message detection is enabled, normalized message text is held in memory for the configured rule window; the bot's cleanup removes rate-tracking data within about an hour. This data is lost when the bot restarts. The Discord library also caches recent messages in memory (normally up to 1,000); messages are displaced as the cache fills or lost on restart. The bot does not archive ordinary direct-message conversations, but it may process and store information submitted to a command or form, including in a direct message, when that feature requires it.
+- If staff configure server logging and leave the logging feature enabled, the bot can post log messages to the chosen Discord channels. **Message logs:** edits can include the author and ID, channel, message link, and text before and after the edit. Deletions can include the channel and, if the deleted message is in the bot's cache, the author and ID, message text and attachment filenames. If it is not cached, the bot cannot include those details. Bulk-deletion logs show the channel and number of deleted messages. **Member logs:** join logs include the member ID and account-creation date; leave logs can include the member ID, join date and roles; nickname and role-change logs identify the member and show the change. **Voice logs:** identify the member and voice channels joined, left or moved between. The bot does not record voice audio. These log posts are in Discord, not the bot's database, and the server controls channel access and retention.
+- Event proof is posted to a channel chosen by the server. Deleting an event or removing activity data from the bot does not delete the proof post or attachment in Discord.
+- The bot does not store IP addresses in its own records. Discord and the hosting provider may process IP addresses under their own policies.
+- The bot does not use advertising identifiers, tracking cookies or analytics about you.
 
-- General message text is not saved in the bot's database. It passes through the bot's memory: auto-moderation reads it, and if the duplicate-message rule is switched on, a copy is kept in memory for up to about one hour (or for the rule's shorter configured window). The bot's Discord library also holds up to its most recent 1,000 messages in memory, until they are displaced or the bot restarts. The bot does not archive general direct-message conversations, but it may process information you send directly to it through a command or form, including in a direct message, when that feature requires it.
-- If a server's staff switch on server logging, the bot can post copies of message edits and deletions to that server's chosen Discord channel. When available, edit logs include the author and user ID, channel, message link, previous text and new text; deletion logs include the author and user ID, channel, message text and attachment filenames. Deleted-message content is available only when Discord's library has the message in its cache. Member logs can include the member's ID and name, account-creation date, join date and roles, as well as join/leave events and nickname and role changes. Voice logs can include the member's ID and name and the voice channels they joined, left or moved between. The bot does not record voice audio. These log posts are in Discord, not the bot's database, and are controlled by that server.
-- Event proof is posted to a Discord channel chosen by the server. The bot stores a link to the proof post with the event record. Removing an event or deleting activity data from the bot does not delete that Discord post or its attachment.
-- Passwords and recovery codes are not stored in readable form.
-- IP addresses are not stored in the bot's own records. Discord and the hosting provider can see IP addresses under their own policies.
-- Advertising identifiers, tracking cookies, or analytics about you are not stored.
+## 4. Who receives information
 
-## 4. Who receives it
+**Server staff and people with channel access.** Each server decides which features are enabled and who can see its records. If server logging is enabled, its log posts—including message content when available—are sent to the server's chosen channels. Moderation cases may also be posted to the server's moderation-log channel, and event proof is posted to its chosen proof channel.
 
-**Staff of the server where it was collected.** Each server chooses which features are on and which of its staff can see the results. If staff enable server logging, the resulting log posts—including message content when available—are sent to the Discord channel they chose.
+**Other servers in a network.** Depending on the source server's sharing settings, other servers in the same network can receive a ban, kick, timeout, unban or timeout-lift alert, including the target's ID, action, reason, duration, proof (file or link) and source server's name. They do not receive the source moderator's ID, warnings, message purges, automatic-moderation actions, or duty and event data. The universal network includes every server the bot is in. Each receiving server chooses whether to ignore, show, review or automatically apply an incoming action, separately for bans, kicks, timeouts and unbans. It can configure alerts to ping selected members or roles. Staff can configure different handling for a target who is staff in the receiving server. A receiving server may keep its own record of its decision or action.
 
-**Other servers, only for network records.** Servers in the same network can be told about a ban, kick, timeout or unban: your user ID, the action, the reason, the duration, any proof (file or link) and the name of the server. Warnings, message purges, automatic moderation actions, duty and event data and the identity of the staff member are not sent to other servers. The universal network includes every server the bot is in. Each receiving server decides what to do: ignore it, show an alert, ask its staff, or apply it, and some apply actions automatically (section 7). Receiving servers can configure alerts to ping selected members or roles. Other servers may keep their own record of what they did.
+**Google, if a server connects a Google Sheet.** The sheet receives the Discord ID and the fields the server maps, such as a display name, duty minutes and event counts. If the bot cannot retrieve a display name, it can use the user ID instead. The sheet belongs to that server. When you leave or request deletion, the bot queues removal of your row; updates are processed by a background sync and may be delayed or retried if Google is unavailable. Copies saved elsewhere and Google's version history are controlled by that server's staff. While deletion is pending after the bot is removed from a server, the bot pauses updates to that server's sheets. The bot does not delete the sheet itself or its existing contents when it deletes its own records.
 
-**Google, only if a server connects a Google Sheet.** The sheet receives the Discord user ID, display name (or the user ID if the bot cannot retrieve the display name), duty minutes and event counts of members who have duty or event records. The sheet belongs to that server. The bot requests removal of your row when you leave the server or request deletion of your data. The removal may take time, for example if Google is unavailable and the bot needs to retry. Copies already saved elsewhere, and Google's version history, are controlled by that server's staff. The bot stops sending updates to a server's sheets as soon as it is removed from that server.
+**Service providers.** Discord (the platform), Vortigern Industries (the host, located in the USA), Proton Mail by Proton AG (for email replies; Information transmitted through email may be processed by Proton in accordance with its [Privacy Policy](https://proton.me/legal/privacy) and [Proton Mail Privacy Policy](https://proton.me/mail/privacy-policy).), and haveibeenpwned.com. When the optional password-breach check is enabled, haveibeenpwned.com receives only the first five characters of a hash of a new password. The operator can switch this check off.
 
-**Service providers.** Discord (the platform the bot runs on), Vortigern Industries (where the bot and its database run, in the USA), Proton Mail (for email replies), and haveibeenpwned.com, which receives only the first five characters of a hash of a new account password to check it against known breaches (the operator can switch this check off).
+**The operator.** Owner-only commands let the operator list the servers the bot is in and see server-level details such as the server owner, creation and bot-join dates, member/channel/role counts, bot permissions, connected networks and configured features. The operator can read the global log and recent warning/error buffer, send announcements to configured updates channels, grant global permits, review universal-network appeals, and decide deletion requests covering all servers. For an everywhere deletion request, the operator can see the person's punishment history (up to 25 entries) and their request note. The operator can use bot commands in any server, including where a feature or module is switched off or local permits would not allow the command, subject to Discord's own permissions and the bot's safety checks. This can let the operator access information available to that server's staff or take moderation actions there. The operator also has access to the bot's hosting account and files: [CONFIRM WHO CAN ACCESS THESE AND HOW ACCESS IS CONTROLLED].
 
-The bot writes informational messages and warnings or errors to terminal output. The hosting provider says this output is generally not reviewed unless needed to investigate a problem, such as an error. The bot also keeps up to 300 recent warning and error entries in memory for `/owner remote logs`; this buffer is cleared when the bot restarts. Entries include timestamps, severity, logger names and messages, and may include user or server IDs. Recent remote-log entries have secrets redacted; terminal errors may include full tracebacks.
+**Authorities**, if disclosure is required by law.
 
-**The operator** can see server-level information and the global log. **Authorities**, if the law requires it.
+We do not sell personal data, share it with advertising networks or data brokers, or use it to train AI models.
 
-We do not sell your data, share it with advertising networks or data brokers, or use it to train AI models.
+## 5. How long information is kept
 
-## 5. How long it is kept
-
-| What | How long | Notes |
+| Information | Retention | Notes |
 |---|---|---|
-| Moderation records (warnings, timeouts, kicks, purges, unbans) | 1 year by default, then deleted | Each server can change this. |
-| Bans | 2 years by default, then deleted | A running temporary ban is kept until it ends. |
-| Proof files | Same as the record they belong to | |
-| Appeals | 1 month after the decision | Open appeals until decided. |
-| Network alerts and records | Usually 90 days | They may remain longer while delivery is queued or in progress, or while a review is pending. Proof files are removed once they are no longer needed for delivery. |
-| Duty and event records | Until you leave the server or ask for deletion | No automatic expiry. |
-| Staff accounts | Until you delete them | Sign-in history and temporary lockout information are kept while the account exists. |
-| Global log | 1 year | |
-| Privacy requests | 1 year after they are handled | An approved request to delete everything everywhere also deletes the request itself. |
-| Deletion record | 200 days | In a separate file, so a restored old backup does not bring deleted data back. |
-| Duplicate-message copies | In memory only; up to about one hour or the shorter configured rule window | Lost on restart. |
-| Recent messages in the bot's Discord library | In memory only; up to the most recent 1,000 messages, or until displaced or restart | |
-| Recent warning and error messages | In memory until the bot restarts | Up to 300 entries are available to the operator through `/owner remote logs`; secrets are redacted in this buffer. |
-| Terminal output | The hosting provider's retention period, if any: [PERIOD] | The bot can write informational messages and warnings or errors; error output may include full tracebacks. |
+| Warnings, timeouts, kicks, purges and other non-ban moderation records | 1 year by default | Server staff can change the period, including keeping records until manually removed. |
+| Ban records | 2 years by default | Server staff can change the period. A temporary ban that is still running is not removed by routine retention cleanup. |
+| Moderation proof files | With the case | Deleted with the case, subject to the temporary-ban and deletion rules below. |
+| Decided appeals | 30 days after decision | Open appeals remain until decided. |
+| Network records | 90 days after creation | May remain longer while delivery or review is pending. Proof files are removed when no longer needed for delivery. |
+| Duty and event records | Until you leave the server or request deletion | No automatic expiry. The bot removes them when it detects that you leave. |
+| Staff accounts | Until deleted | Authentication events are retained for up to 180 days. Failed-attempt and lockout data is retained while the account exists. |
+| Global log | 1 year | Includes actions authorized by global permits and certain operator actions. |
+| Completed privacy requests | 1 year after handling | An approved everywhere deletion also deletes the request itself. |
+| Deletion ledger | 200 days | A separate file used to repeat deletions after restoration of an old backup. |
+| Duplicate-detection and rate-tracking data | In memory; up to about 1 hour, or the shorter configured rule window | Lost on restart. |
+| Discord library's recent-message cache | In memory; normally up to 1,000 recent messages | Messages are displaced as the cache fills; cache is lost on restart. |
+| Recent warning and error entries | In memory until restart; up to 300 entries | Available to the operator through `/owner remote logs`; configured secrets and token-like strings are redacted. |
+| Terminal output | In memory until restart; up to 300 entries | May include informational messages, warnings, errors and full error tracebacks; lines may contain user or server IDs. |
 
-When you leave a server, your duty and event records there are deleted, your permits there are removed, and the bot requests removal of your row from connected sheets.
+When the bot detects that you leave a server, it removes your duty and event records there, removes your user permit assignments there, and queues removal of your Google Sheets row. This depends on the bot receiving the leave event while running; a delayed or unavailable sheet sync can delay row removal.
 
 ### When the bot is removed from a server
 
-The server's data is deleted **3 days** after the removal. Its staff can choose **immediately** instead (`/privacy removal`). Until the deadline, the bot does not delete or change that server's data, and it pauses updates to that server's Google Sheets. If the bot is added back within the 3 days, the pending deletion is cancelled and nothing is lost. After the deadline, the bot deletes the server data described below; that deletion cannot be undone by adding the bot back.
+The server's own data is scheduled for deletion **3 days** after removal by default. Its staff can instead choose immediate deletion using `/privacy removal`. While deletion is pending, the bot pauses updates to that server's Google Sheets. If the bot is added back before the deadline, the pending deletion is cancelled and the server's data remains. Once deletion has taken place, adding the bot back does not restore that data.
 
-- **Deleted from the bot:** the server's settings, permits, duty and event records, its staff accounts, privacy requests, and the moderation records, proof files and appeals that were not shared through a network.
-- **Kept until the whole network is gone:** moderation records and alerts shared through a network, because other servers rely on them. They are deleted once the bot has been removed from every server of that network for the same time. A new member, or the bot being added back to any server of the network, keeps them. Dissolving a network does not delete them by itself. The universal network contains every server, so its shared records stay while the bot is in any server; they are still deleted on that server's retention schedule above. A record with delivery queued or in progress, or with a review pending, may remain longer than 90 days.
-- **Not deleted by the bot:** Google Sheets, messages and log posts in Discord, including event-proof posts and their attachments. The bot also does not delete copies other servers have made of network alerts. The global log is kept for 1 year.
-
-The bot stops sending updates to the removed server's Google Sheets while deletion is pending. It does not remove existing sheet contents or Discord posts when it deletes the server's data from its own database.
+- **Deleted from the bot:** that server's settings, permits, duty and event records, staff accounts, privacy requests, and moderation cases, proof files and appeals that were not shared through a network.
+- **Kept until the network is gone:** network-shared moderation cases and alerts remain while any server in that network is still active or has not passed its removal deadline. They are deleted after every server in that network has passed its deadline or left. Adding a server to the network or adding the bot back can keep those records. Dissolving a network alone does not delete them. Shared moderation cases remain subject to the retention settings of the server that created them; pending deliveries or reviews can also delay removal.
+- **Not deleted by the bot:** Google Sheets and messages or log posts already in Discord, including event-proof posts and attachments, and copies other servers have made of network alerts. The global log is retained on its own one-year schedule.
 
 ## 6. Your rights and how to use them
 
-* **See your data and get a copy.** `/privacy mydata` gives a summary and a copy of the data returned for you, visible only to you: a JSON file and, if proof is attached to records about you, a zip with the proof files exactly as they were attached (links are listed in the JSON). The export can include moderation and network records, appeals, duty sessions, event participation and events you logged, moderation actions you carried out, permit information and exceptions, account metadata, privacy requests, deletion-record entries, network-alert ping settings, and global-permit activity. It does not include staff names, other people's data, passwords, two-factor secrets or recovery codes. Proof collections over the export limit may be left out; the JSON says which files were omitted, and you can ask the operator for them.
-* **Delete your data.** Use `/privacy request` and choose **Deletion**, then choose this server or everywhere and confirm. Duty and event data are deleted straight away, and removal of your sheet rows is queued; it may take time to complete. Moderation and network records are kept for safety (for example to stop ban evasion) until a person reviews the request. A request about one server is decided by that server's staff. If approved, eligible moderation cases are anonymised and their proof files and appeals are deleted; network records for that server are deleted. A running temporary ban and its identifying record may be kept until it ends. A request about everywhere is decided by the operator. If approved, everything the bot holds about you is permanently deleted from every server, including your accounts, proof files, appeals, permits, the request itself and your user ID; nothing is kept to record that it happened. The bot attempts to lift running temporary bans first. If a request is declined, moderation and network records are kept; duty and event data already deleted and sheet-row removals already requested are not restored. The bot will try to notify you by direct message about the decision, but delivery is not guaranteed. Only one open request per person and scope is processed at a time.
-* **Delete your account.** `/acc delete` or `/gacc delete`. They ask for your password and, if 2FA is enabled, your 2FA code.
-* **Correct, restrict, or object to use of your data**, or ask a question: (see section 11).
-* **Complain** to your data protection authority if you live in the EU, EEA or UK.
+**Get a copy.** Use `/privacy mydata` for a private summary and export, either for the current server or everywhere. The export can include moderation and network records about you, their proof links and attached proof files, appeals, duty sessions, event participation and events you logged, user-level permits and exceptions, account metadata (creation/password-change dates, 2FA status and unused recovery-code count), privacy requests, deletion-ledger entries, network-alert ping settings, global-permit activity, and a list of moderation actions you carried out (type and date only). It may also show counts of appeals you decided. Staff names, other people's data, passwords, two-factor secrets, recovery codes and account sign-in history are not included. Proof files are provided exactly as attached when possible. Large exports may be split into several files; proof files beyond the export limit are listed as omitted in the JSON, and you can ask the operator for a copy. Links are listed in the JSON; a linked file is not included as an attachment.
 
-We reply within one month. If you cannot use Discord, you can make a request by email.
+You can also use `/privacy request` and choose **Access** to request a copy; this records the completed access request. You do not need to make an access request to use `/privacy mydata`.
+
+**Request deletion.** Use `/privacy request`, choose **Deletion**, select this server or everywhere, and confirm. Duty and event data are deleted when you confirm, and sheet-row removal is queued. This happens before staff or the operator decide whether moderation or network records should be deleted. If a later deletion request is declined, already-deleted duty/event data and already-requested sheet removals are not restored.
+
+A server-level request is reviewed by that server's staff. If approved, inactive moderation cases about you are anonymised, their proof files and appeals are deleted, and network records originating from that server about you are deleted. A temporary-ban case that is still active is retained until the ban ends. If declined, the decision and reason are sent to you by direct message when possible; already-removed activity data is not restored.
+
+An everywhere request is reviewed by the operator. If approved, the bot attempts to lift running temporary bans first; if a lift fails, it may need to be lifted manually by that server's staff. The bot then deletes the records it holds about you across servers, including accounts, moderation and network records, proof files, appeals, permits, privacy requests and your ID from other people's records. The request itself is deleted. The separate deletion ledger still keeps a deletion entry with your user ID and the deletion action for up to 200 days so the deletion can be repeated if an old backup is restored. The operator attempts to notify you by direct message before carrying out an approved everywhere deletion; delivery is not guaranteed. If the request is declined, a direct message with the reason is attempted, but the duty/event data and sheet removals already processed or queued are not undone.
+
+You can have one open deletion request for everywhere and one open deletion request per server at a time. The bot may not create a review request if it holds no moderation or network records about you and you provided no note requiring review.
+
+**Delete a staff account.** Use `/acc delete` for the current server account or `/gacc delete` for the global account. The bot asks for your password and, if 2FA is enabled, your 2FA code. Account deletion removes the account, recovery codes and lockout data; a deletion authentication event may remain in sign-in history for up to 180 days.
+
+To correct, restrict or object to use of your data, or ask a question, contact moddy.owner@protonmail.com. You can also complain to your data-protection authority if you live in the EU, EEA or UK. If you cannot use Discord, you can contact the operator by email. We aim to reply within one month.
 
 ## 7. Automatic actions
 
-If a server's staff switch it on, auto-moderation can delete messages, warn, time out, and kick or ban without a person reviewing each action first. Staff with a permit level are exempt, and the server owner and administrators are never kicked or banned automatically. The ready-made rule sets never kick or ban. A server can also configure a network to apply incoming bans, kicks, timeouts or unbans automatically; an appeal lifting a timeout or ban can also be applied according to the receiving server's network settings. A person who is punished automatically can appeal the original punishment under section 6. A punishment applied in a receiving server because of a network alert is not separately appealable there; appeal the original network punishment.
+If enabled by a server's staff, auto-moderation can delete messages, warn, time out, kick or ban people without a person reviewing each action first. Staff with any permit level are exempt from auto-moderation. The server owner and administrators are not kicked or banned automatically. The ready-made rule sets do not kick or ban, though staff can configure rules to do so. A person punished automatically can appeal the original punishment.
+
+A server can also configure its network to alert, request review of, ignore or automatically apply incoming bans, kicks, timeouts and unbans. A timeout lift or unban can also be applied when it matches an action previously applied through that network. Network actions applied in a receiving server are recorded there as non-appealable cases; appeal the original network punishment instead.
 
 ## 8. Security
 
-* Passwords are stored as salted Argon2id hashes.
-* Two-factor secrets are encrypted with AES-256-GCM. The key is kept outside the database.
-* Recovery codes are stored as hashes.
-* Unlock sessions exist only in memory.
-* The main database is a SQLite file on the hosting machine. Staff-account data is held in two separate SQLite files: one for server accounts and one for global accounts. These files are not encrypted by the bot, and backups are the operator's responsibility; [DRAFTING NOTE: confirm how backups are made, how long they are kept, and who can access them].
-* No system is perfectly secure.
+- Passwords are stored as salted Argon2id hashes. A separate password-derived hash is used to detect similar passwords.
+- Two-factor secrets are encrypted with AES-256-GCM. The encryption key is kept outside the database files.
+- Recovery codes are stored as hashes.
+- Unlock sessions exist only in memory.
+- The main database is a SQLite file. Server-account and global-account data are held in separate SQLite files (`accounts.db` and `global_accounts.db`). The bot does not encrypt these database files. A separate deletion-ledger JSONL file is kept outside the databases so deletions can be replayed after an old database backup is restored.
+- Backups are the operator's responsibility. Backup frequency, retention and access are: [CONFIRM AND DESCRIBE].
+- The bot keeps up to 300 recent warning/error entries in memory. The remote buffer redacts configured secrets, private-key blocks and token-like strings, but this should not be treated as a guarantee that every sensitive value is removed. Terminal errors may contain full tracebacks.
+- No system is perfectly secure.
 
-If we become aware of unauthorised access to data the bot holds, we will notify the affected people and Discord, as the Discord Developer Policy requires.
+If the operator becomes aware of unauthorised access to data held by the bot, the operator will notify affected people where they can be reached and Discord as required by applicable rules, including the Discord Developer Policy.
 
 ## 9. Discord's rules
 
-This policy works within the Discord Terms of Service, the Developer Terms and the Discord Developer Policy. The bot uses Discord data only to provide the features described here. It does not use Discord data to profile people or to target them with advertising or marketing, and it does not contact people outside Discord using that data.
+The bot is intended to use Discord data only to provide the features described in this policy. It does not use Discord data to profile people or target them with advertising or marketing, and it does not contact people outside Discord using Discord data.
 
 ## 10. Changes
 
