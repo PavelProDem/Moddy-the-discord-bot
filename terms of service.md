@@ -5,7 +5,7 @@ permalink: /terms-of-service/
 # Terms of Service
 
 **Bot:** Moddy  
-**Operator:** @pavelprodem, Finland
+**Operator:** @pavelprodem, Finland  
 **Contact:** moddy.owner@protonmail.com · [Moddy Support Server](https://discord.com/invite/kh84jKHMDQ)  
 **Effective:** 01.01.2027
 
