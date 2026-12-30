@@ -5,9 +5,9 @@ permalink: /terms-of-service/
 # Terms of Service
 
 **Bot:** Moddy  
-**Operator:** @pavelprodem, Finland, Åland Islands  
-**Contact:** moddy.owner@protonmail.com · [Moddy Support Server](https://discord.com/invite/YXURdYJCh8)  
-**Effective:** [DATE]
+**Operator:** @pavelprodem, Finland
+**Contact:** moddy.owner@protonmail.com · [Moddy Support Server](https://discord.com/invite/kh84jKHMDQ)  
+**Effective:** 01.01.2027
 
 These Terms govern your use of the Moddy Discord bot and its related features (the “Service”). By adding Moddy to a server, configuring it, or using its commands or features, you agree to these Terms. If you do not agree, do not use the Service. If you use Moddy for a server or organization, you confirm that you are authorized to accept these Terms on its behalf.
 
@@ -62,7 +62,7 @@ Google Sheets and other third-party services are governed by their own terms and
 
 ## 7. Privacy
 
-Your use of Moddy is also subject to the [Privacy Policy]([PRIVACY POLICY LINK]), which describes what information the bot handles, how it is used and retained, and how to make a privacy request.
+Your use of Moddy is also subject to the [Privacy Policy](https://pavelprodem.github.io/Moddy-the-discord-bot/privacy-policy/), which describes what information the bot handles, how it is used and retained, and how to make a privacy request.
 
 ## 8. Availability, suspension and ending use
 
@@ -78,12 +78,12 @@ To the extent permitted by law, the operator is not responsible for indirect or 
 
 ## 10. Changes to these Terms
 
-The operator may update these Terms as the Service or its requirements change. Material changes will be announced in [ANNOUNCEMENT CHANNEL OR SUPPORT SERVER] before they take effect, where reasonably practicable, and the effective date above will be updated. If you do not agree to revised Terms, stop using the Service.
+The operator may update these Terms as the Service or its requirements change. Material changes will be announced in the support server (see section 11) and announce through the bot (if you have set up the /updates channel) about 14 days before they take effect, where reasonably practicable, and the effective date above will be updated. If you do not agree to revised Terms, stop using the Service. Continued use after that date means you accept the change.
 
 ## 11. Governing law
 
-These Terms are governed by the laws of Finland, without limiting any mandatory consumer protections or rights that apply where you live. If any part of these Terms cannot be enforced, the remaining parts continue to apply.
+These Terms are governed by the laws of Finland/EU, without limiting any mandatory consumer protections or rights that apply where you live. If any part of these Terms cannot be enforced, the remaining parts continue to apply.
 
 ## 12. Contact
 
-Questions about these Terms can be sent to **moddy.owner@protonmail.com** or raised in the [Moddy Support Server](https://discord.com/invite/YXURdYJCh8).
+Questions about these Terms can be sent to **moddy.owner@protonmail.com** or raised in the [Moddy Support Server](https://discord.com/invite/kh84jKHMDQ).
