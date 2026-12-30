@@ -1,0 +1,52 @@
+
+:root {
+    --background: #f3f4f6;
+    --surface: #ffffff;
+    --text: #1f2937;
+    --muted: #6b7280;
+    --link: #2563eb;
+    --border: #e5e7eb;
+}
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+    --background: #111318;
+    --surface: #1b1e25;
+    --text: #e5e7eb;
+    --muted: #a1a1aa;
+    --link: #8ab4ff;
+    --border: #343944;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    transition: background 0.2s, color 0.2s;
+}
+
+main {
+    background: var(--surface);
+    border-color: var(--border);
+}
+
+p, footer {
+    color: var(--muted);
+}
+
+a {
+    color: var(--link);
+}
+
+.theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    background: var(--surface);
+    color: var(--text);
+    cursor: pointer;
+    font-size: 21px;
+}
