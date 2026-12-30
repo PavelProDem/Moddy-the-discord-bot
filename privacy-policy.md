@@ -6,8 +6,8 @@ permalink: /privacy-policy/
 
 **Bot:** Moddy  
 **Operator:** @pavelprodem, Finland, Åland Islands  
-**Contact:** moddy.owner@protonmail.com  
-**Effective:** 12.12.2026
+**Contact:** moddy.owner@protonmail.com · [Moddy Support Server](https://discord.com/invite/kh84jKHMDQ)  
+**Effective:** 01.01.2027
 
 This policy explains what Moddy stores when you use it on Discord, why, how long, who can see it, and what you can do about it. It applies to people who use the bot's commands, are moderated by it, appeal a punishment, or are on a server where its features are enabled. `/privacy info` gives a short version in Discord.
 
@@ -62,7 +62,7 @@ The bot stores information needed for features that a server enables or a person
 
 **Service providers.** Discord (the platform), Vortigern Industries (the host, located in the USA), Proton Mail by Proton AG (for email replies; Information transmitted through email may be processed by Proton in accordance with its [Privacy Policy](https://proton.me/legal/privacy) and [Proton Mail Privacy Policy](https://proton.me/mail/privacy-policy).), and haveibeenpwned.com. When the optional password-breach check is enabled, haveibeenpwned.com receives only the first five characters of a hash of a new password. The operator can switch this check off.
 
-**The operator.** Owner-only commands let the operator list the servers the bot is in and see server-level details such as the server owner, creation and bot-join dates, member/channel/role counts, bot permissions, connected networks and configured features. The operator can read the global log and recent warning/error buffer, send announcements to configured updates channels, grant global permits, review universal-network appeals, and decide deletion requests covering all servers. For an everywhere deletion request, the operator can see the person's punishment history (up to 25 entries) and their request note. The operator can use bot commands in any server, including where a feature or module is switched off or local permits would not allow the command, subject to Discord's own permissions and the bot's safety checks. This can let the operator access information available to that server's staff or take moderation actions there. The operator also has access to the bot's hosting account and files: [CONFIRM WHO CAN ACCESS THESE AND HOW ACCESS IS CONTROLLED].
+**The operator.** Owner-only commands let the operator list the servers the bot is in and see server-level details such as the server owner, creation and bot-join dates, member/channel/role counts, bot permissions, connected networks and configured features. The operator can read the global log and recent warning/error buffer, send announcements to configured updates channels, grant global permits, review universal-network appeals, and decide deletion requests covering all servers. For an everywhere deletion request, the operator can see the person's punishment history (up to 25 entries) and their request note. The operator can use bot commands in any server, including where a feature or module is switched off or local permits would not allow the command, subject to Discord's own permissions and the bot's safety checks. This can let the operator access information available to that server's staff or take moderation actions there.
 
 **Authorities**, if disclosure is required by law.
 
@@ -128,7 +128,7 @@ A server can also configure its network to alert, request review of, ignore or a
 - Recovery codes are stored as hashes.
 - Unlock sessions exist only in memory.
 - The main database is a SQLite file. Server-account and global-account data are held in separate SQLite files (`accounts.db` and `global_accounts.db`). The bot does not encrypt these database files. A separate deletion-ledger JSONL file is kept outside the databases so deletions can be replayed after an old database backup is restored.
-- Backups are the operator's responsibility. Backup frequency, retention and access are: [CONFIRM AND DESCRIBE].
+- Backups are the operator's responsibility. Backup frequency, retention and access are: once every two months, maintained for 4 months after which is deleted, access is limited to the Operator.
 - The bot keeps up to 300 recent warning/error entries in memory. The remote buffer redacts configured secrets, private-key blocks and token-like strings, but this should not be treated as a guarantee that every sensitive value is removed. Terminal errors may contain full tracebacks.
 - No system is perfectly secure.
 
@@ -140,8 +140,8 @@ The bot is intended to use Discord data only to provide the features described i
 
 ## 10. Changes
 
-We will announce material changes in the support server (see section 11) and announce through the bot (if you have set up the /updates channel) before they take effect, and the date at the top will change. Continued use after that date means you accept the change.
+The operator may update the Policy as the Service or its privacy-related points change. Material changes will be announced in the support server (see section 11) and announce through the bot (if you have set up the /updates channel) about 14 days before they take effect, where reasonably practicable, and the effective date above will be updated. If you do not agree to revised Policy, stop using the Service. Continued use after that date means you accept the change.
 
 ## 11. Contact
 
-moddy.owner@protonmail.com · [Moddy Support Server](https://discord.com/invite/YXURdYJCh8)
+Questions about the Policy can be sent to **moddy.owner@protonmail.com** or raised in the [Moddy Support Server](https://discord.com/invite/kh84jKHMDQ).
