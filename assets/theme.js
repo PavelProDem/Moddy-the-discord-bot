@@ -1,54 +1,39 @@
 (() => {
-    const storageKey = "moddy-theme";
     const root = document.documentElement;
     const button = document.querySelector(".theme-toggle");
     const icon = button?.querySelector(".theme-icon");
     const themeColor = document.querySelector('meta[name="theme-color"]');
+    let theme;
 
-    let savedTheme = null;
     try {
-        savedTheme = localStorage.getItem(storageKey);
-    } catch (_) {
-        // Storage may be unavailable in restricted browsing contexts.
+        theme = localStorage.getItem("moddy-theme");
+    } catch {
+        // Continue with the system preference when storage is unavailable.
     }
 
-    const systemPrefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    const initialTheme =
-        savedTheme === "dark" || savedTheme === "light"
-            ? savedTheme
-            : systemPrefersDark
-                ? "dark"
-                : "light";
-
-    function applyTheme(theme) {
-        root.dataset.theme = theme;
-
-        if (icon) {
-            icon.textContent = theme === "dark" ? "☀" : "☾";
-        }
-
-        if (button) {
-            const label = theme === "dark" ? "Switch to light theme" : "Switch to dark theme";
-            button.setAttribute("aria-label", label);
-            button.setAttribute("title", label);
-        }
-
-        themeColor?.setAttribute(
-            "content",
-            theme === "dark" ? "#111318" : "#f3f4f6"
-        );
+    if (theme !== "light" && theme !== "dark") {
+        theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
     }
 
-    applyTheme(initialTheme);
+    function applyTheme(nextTheme) {
+        root.dataset.theme = nextTheme;
+        if (icon) icon.textContent = nextTheme === "dark" ? "☀" : "☾";
+
+        const label = nextTheme === "dark" ? "Switch to light theme" : "Switch to dark theme";
+        button?.setAttribute("aria-label", label);
+        button?.setAttribute("title", label);
+        themeColor?.setAttribute("content", nextTheme === "dark" ? "#111318" : "#ffffff");
+    }
+
+    applyTheme(theme);
 
     button?.addEventListener("click", () => {
-        const nextTheme = root.dataset.theme === "dark" ? "light" : "dark";
-        applyTheme(nextTheme);
-
+        theme = root.dataset.theme === "dark" ? "light" : "dark";
+        applyTheme(theme);
         try {
-            localStorage.setItem(storageKey, nextTheme);
-        } catch (_) {
-            // The selected theme still applies for the current page view.
+            localStorage.setItem("moddy-theme", theme);
+        } catch {
+            // The chosen theme still applies until the page is closed.
         }
     });
 })();

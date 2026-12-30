@@ -1,2 +1,11 @@
 markdown: kramdown
 theme: minima
+defaults:
+  - scope:
+      path: "privacy-policy.md"
+    values:
+      layout: theme-toggle
+  - scope:
+      path: "terms of service.md"
+    values:
+      layout: theme-toggle
