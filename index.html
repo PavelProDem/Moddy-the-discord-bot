@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+    <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#111827">
@@ -63,9 +63,14 @@
     </style>
 </head>
 <body>
-    <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">
-        <span class="theme-icon" aria-hidden="true">☾</span>
-    </button>
+    <header class="site-header">
+            <a class="site-brand" href="{{ '/' | relative_url }}">Moddy</a>
+            <nav class="site-nav" aria-label="Official documents">
+                <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">
+                    <span class="theme-icon" aria-hidden="true">☾</span>
+                </button>
+            </nav>
+        </header>
     <main>
 <h2>Official documentation and policies for Moddy</h2>
 
