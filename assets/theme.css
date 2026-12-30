@@ -210,3 +210,32 @@ body {
         gap: 8px;
     }
 }
+
+.home-page {
+    padding: 60px 20px;
+}
+
+.site-card.home-card {
+    padding: 40px;
+    box-shadow: none;
+}
+
+.home-content h2 {
+    margin-top: 32px;
+    font-size: 19px;
+}
+
+.home-content a {
+    color: var(--link);
+    text-decoration: none;
+}
+
+.home-content a:hover {
+    text-decoration: underline;
+}
+
+.site-footer.home-footer {
+    margin-top: 40px;
+    padding-top: 20px;
+    font-size: 13px;
+}
