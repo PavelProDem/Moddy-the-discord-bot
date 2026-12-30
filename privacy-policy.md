@@ -6,7 +6,7 @@ permalink: /privacy-policy/
 
 # Privacy Policy
 
-**Bot:** Moddy  **Bot:** Moddy  
+**Bot:** Moddy  
 **Operator:** @pavelprodem, Finland, Åland Islands  
 **Contact:** moddy.owner@protonmail.com  
 **Effective:** 12.12.2026
