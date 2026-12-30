@@ -2,6 +2,7 @@
 title: Privacy Policy
 permalink: /privacy-policy/
 ---
+# Privacy Policy
 
 **Bot:** Moddy  
 **Operator:** @pavelprodem, Finland, Åland Islands  
