@@ -1,49 +1,54 @@
-
 (() => {
-    const key = "moddy-theme";
+    const storageKey = "moddy-theme";
     const root = document.documentElement;
+    const button = document.querySelector(".theme-toggle");
+    const icon = button?.querySelector(".theme-icon");
+    const themeColor = document.querySelector('meta[name="theme-color"]');
 
-    let saved;
+    let savedTheme = null;
     try {
-        saved = localStorage.getItem(key);
-    } catch (_) {}
+        savedTheme = localStorage.getItem(storageKey);
+    } catch (_) {
+        // Storage may be unavailable in restricted browsing contexts.
+    }
 
-    const initial = saved === "dark" || saved === "light"
-        ? saved
-        : (window.matchMedia("(prefers-color-scheme: dark)").matches
-            ? "dark" : "light");
+    const systemPrefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    const initialTheme =
+        savedTheme === "dark" || savedTheme === "light"
+            ? savedTheme
+            : systemPrefersDark
+                ? "dark"
+                : "light";
 
     function applyTheme(theme) {
         root.dataset.theme = theme;
 
-        const button = document.querySelector(".theme-toggle");
-        if (button) {
-            button.textContent = theme === "dark" ? "☀" : "☾";
-            button.setAttribute(
-                "aria-label",
-                theme === "dark" ? "Switch to light theme" : "Switch to dark theme"
-            );
+        if (icon) {
+            icon.textContent = theme === "dark" ? "☀" : "☾";
         }
 
-        document.querySelector('meta[name="theme-color"]')
-            ?.setAttribute("content", theme === "dark" ? "#111318" : "#f3f4f6");
+        if (button) {
+            const label = theme === "dark" ? "Switch to light theme" : "Switch to dark theme";
+            button.setAttribute("aria-label", label);
+            button.setAttribute("title", label);
+        }
+
+        themeColor?.setAttribute(
+            "content",
+            theme === "dark" ? "#111318" : "#f3f4f6"
+        );
     }
 
-    applyTheme(initial);
+    applyTheme(initialTheme);
 
-    document.addEventListener("DOMContentLoaded", () => {
-        const button = document.querySelector(".theme-toggle");
+    button?.addEventListener("click", () => {
+        const nextTheme = root.dataset.theme === "dark" ? "light" : "dark";
+        applyTheme(nextTheme);
 
-        if (!button) return;
-
-        button.addEventListener("click", () => {
-            const next = root.dataset.theme === "dark" ? "light" : "dark";
-
-            applyTheme(next);
-
-            try {
-                localStorage.setItem(key, next);
-            } catch (_) {}
-        });
+        try {
+            localStorage.setItem(storageKey, nextTheme);
+        } catch (_) {
+            // The selected theme still applies for the current page view.
+        }
     });
 })();
