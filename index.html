@@ -1,97 +1,16 @@
+---
+layout: theme-toggle
+title: Official Documents
+permalink: /
+---
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#111827">
-    <title>Moddy | Official Documents</title>
-    <link rel="stylesheet" href="assets/theme.css">
-    <script src="assets/theme.js" defer></script>
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+<h1>Moddy</h1>
+<p>Official documentation and policies.</p>
 
-        body {
-            margin: 0;
-            padding: 60px 20px;
-            background: var(--page-background);
-            color: var(--text);
-            font-family: Arial, sans-serif;
-        }
+<h2>Documents</h2>
+<p>Our official documents will be published here.</p>
 
-        main {
-            max-width: 720px;
-            margin: auto;
-            padding: 40px;
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-        }
-
-        h1 {
-            margin-top: 0;
-            font-size: 30px;
-        }
-
-        h2 {
-            margin-top: 32px;
-            font-size: 19px;
-        }
-
-        p {
-            color: var(--muted);
-            line-height: 1.7;
-        }
-
-        a {
-            color: var(--link);
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        footer {
-            margin-top: 40px;
-            padding-top: 20px;
-            border-top: 1px solid var(--border);
-            color: var(--muted);
-            font-size: 13px;
-        }
-    </style>
-</head>
-<body>
-    <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">
-        <span class="theme-icon" aria-hidden="true">☾</span>
-    </button>
-    <main>
-        <h1>Moddy</h1>
-        <p>Official documentation and policies.</p>
-
-        <h2>Documents</h2>
-        <p>Our official documents will be published here.</p>
-
-        <ul>
-            <li>
-                <a href="privacy-policy">
-                    Privacy Policy
-                </a>
-            </li>
-        </ul>
-        <ul>
-            <li>
-                <a href="terms-of-service">
-                    Terms of Service
-                </a>
-            </li>
-        </ul>
-
-        <footer>
-            &copy; 2026 Moddy. All rights reserved.
-        </footer>
-    </main>
-</body>
-</html>
+<ul>
+    <li><a href="{{ '/privacy-policy/' | relative_url }}">Privacy Policy</a></li>
+    <li><a href="{{ '/terms-of-service/' | relative_url }}">Terms of Service</a></li>
+</ul>
