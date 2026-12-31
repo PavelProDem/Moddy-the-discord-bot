@@ -250,3 +250,37 @@
         grid-column: auto;
     }
 }
+
+.command-context {
+    margin: 8px 0 0;
+    color: var(--text);
+    font-size: 0.88rem;
+    line-height: 1.55;
+}
+
+.data-note {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-left: 3px solid var(--link);
+    border-radius: 0 7px 7px 0;
+    background: var(--page-background);
+    font-size: 0.82rem;
+}
+
+.data-note strong {
+    display: block;
+    margin-bottom: 3px;
+    color: var(--text);
+    font-size: 0.78rem;
+}
+
+.data-note p {
+    margin: 0;
+    color: var(--muted);
+    line-height: 1.5;
+}
+
+.data-note a {
+    color: var(--link);
+    white-space: nowrap;
+}
