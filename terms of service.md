@@ -17,7 +17,7 @@ You must meet Discord’s minimum age requirement and the minimum age of digital
 
 ## 2. The Service
 
-Moddy provides Discord server tools that can include moderation records, appeals, staff permits and accounts, duty and event tracking, server logs, network sharing of moderation actions, Google Sheets integrations, and automated moderation. The available features depend on what Moddy supports and what server staff configure.
+Moddy provides Discord server tools that can include moderation records, appeals, staff permits and accounts, duty and event tracking, server logs, network sharing of moderation actions, Google Sheets integrations, automated moderation, global staff reports, and operator-managed service restrictions on users or servers. The available features depend on what Moddy supports, what the operator configures and what server staff configure.
 
 The Service is currently provided without charge. The operator may add, change, limit or discontinue features. No particular feature or level of availability is guaranteed.
 
@@ -58,7 +58,7 @@ You retain any rights you have in information, reasons, notes, proof files, link
 
 Network features can send configured moderation records to other servers and may allow a receiving server to review or automatically apply an action. Alerts and records may be incomplete, inaccurate or delayed. Staff at a receiving server should review the information and consider its context before deciding whether to act. Each server controls its own settings and is responsible for decisions it makes based on those records. The operator does not control how another server uses or retains information it receives.
 
-Google Sheets and other third-party services are governed by their own terms and privacy practices. The operator does not control those services or their availability. Review their terms before connecting or using them.
+Google Sheets integrations and Google Drive storage used by the operator for encrypted database backups rely on Google's services, which are governed by Google's own terms and privacy practices. The operator does not control Google's services or their availability. Server staff should review Google's terms before connecting a Sheet; the Privacy Policy describes the backup data flow.
 
 ## 7. Privacy
 
@@ -69,6 +69,8 @@ Your use of Moddy is also subject to the [Privacy Policy](https://pavelprodem.gi
 You can stop using Moddy at any time, including by removing it from your server. Removing the bot does not necessarily immediately delete data; the Privacy Policy explains the removal schedule and what may remain.
 
 The operator may, at their discretion and with or without notice where permitted by law, restrict, suspend or end access to the Service, or change, limit or discontinue any part of it. This may include responding to misuse, protecting the Service or its users, complying with law or Discord’s requirements, or making operational or other changes. Server owners can also disable features or remove the bot.
+
+The operator can place a service-wide restriction on a Discord user or server. Restrictions have an operator-recorded reason and duration and may be permanent; optional supporting proof may also be stored. A user restriction blocks that user from bot commands, while a server restriction blocks ordinary users from bot commands in that server. The bot owner retains an administrative bypass. When a blocked user tries a command, Moddy explains the restriction and provides a support-server ticket route to request review where available. Asking for review does not automatically remove the restriction. The Privacy Policy describes the information retained for these restrictions.
 
 ## 9. Disclaimer and liability
 
